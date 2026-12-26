@@ -1,4 +1,8 @@
 <p align="center">
+  <img alt="Broadcast Appliance logo: a camera iris with ten colored blades and a light in the middle" src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/logo/logo.webp" width="140">
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/art/en/hero-dark.webp">
     <img alt="Broadcast Appliance. Ten live studios. One for each kind of gathering." src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/art/en/hero-light.webp" width="100%">
@@ -75,6 +79,12 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img alt="An orange camera with legs, on the move" src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/logo/camarita.webp" width="240">
+  &nbsp;&nbsp;
+  <img alt="A lighthouse sending out beams of five colors" src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/logo/faro.webp" width="240">
+</p>
 
 They are in beta: rehearse with your own equipment before anything important.
 

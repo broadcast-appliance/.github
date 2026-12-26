@@ -1,4 +1,8 @@
 <p align="center">
+  <img alt="Logo de Broadcast Appliance: un diafragma de cámara con diez láminas de colores y una luz en el centro" src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/logo/logo.webp" width="140">
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/art/es/hero-dark.webp">
     <img alt="Broadcast Appliance. Diez estudios en vivo. Uno para cada encuentro." src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/art/es/hero-light.webp" width="100%">
@@ -75,6 +79,12 @@
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img alt="Una cámara naranja con patas, caminando" src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/logo/camarita.webp" width="240">
+  &nbsp;&nbsp;
+  <img alt="Un faro que manda haces de cinco colores" src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/logo/faro.webp" width="240">
+</p>
 
 Están en beta: ensayá con tus equipos antes de algo importante.
 
