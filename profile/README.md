@@ -1,8 +1,4 @@
 <p align="center">
-  <img alt="Broadcast Appliance logo: a camera iris with ten colored blades and a light in the middle" src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/logo/logo.webp" width="140">
-</p>
-
-<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/art/en/hero-dark.webp">
     <img alt="Broadcast Appliance. Ten live studios. One for each kind of gathering." src="https://raw.githubusercontent.com/broadcast-appliance/.github/main/profile/art/en/hero-light.webp" width="100%">
